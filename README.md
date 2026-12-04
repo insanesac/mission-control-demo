@@ -2,6 +2,15 @@
 
 A small, runnable portfolio edition of Ergorum Mission Control's architectural ideas: dependency-aware work, swappable workers, bounded retries and evidence-gated completion. It is an independent teaching implementation, not the private production controller.
 
+## What the recorded run proves
+
+- Independent implementation and documentation tasks can execute concurrently.
+- QA is admitted only after both dependencies complete.
+- A deliberately failed QA attempt retries and passes all three sample cases.
+- Failed or unverified work blocks dependent tasks.
+
+Inspect the [recorded execution report](examples/report.json) and [HTML timeline source](examples/report.html). Four unit tests cover the sample run, invalid graphs and failure propagation.
+
 ## Run locally
 
 Requires Python 3.10+; no packages, accounts, keys or network access.
