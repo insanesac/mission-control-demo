@@ -1,0 +1,97 @@
+{
+  "states": {
+    "implement": "done",
+    "document": "done",
+    "validate": "done"
+  },
+  "attempts": {
+    "implement": 1,
+    "document": 1,
+    "validate": 2
+  },
+  "evidence": {
+    "implement": {
+      "verified": true,
+      "artifact": "units.py",
+      "sha256": "36c1c0b43adaaa372fdb79a8b4c048de7d6ab1ea72171b06600ce8d5c9fd62d4"
+    },
+    "document": {
+      "verified": true,
+      "artifact": "README.md",
+      "sha256": "f18ce67bfcf210d62eac79354d2d3f9d48856b467fbf523e2b9a0cb91b227a51"
+    },
+    "validate": {
+      "verified": true,
+      "tests_passed": 3,
+      "tests_total": 3
+    }
+  },
+  "events": [
+    {
+      "task": "implement",
+      "state": "running",
+      "seconds": 0.0001,
+      "attempt": 1,
+      "role": "developer"
+    },
+    {
+      "task": "document",
+      "state": "running",
+      "seconds": 0.0004,
+      "attempt": 1,
+      "role": "writer"
+    },
+    {
+      "task": "implement",
+      "state": "done",
+      "seconds": 0.0007,
+      "evidence": {
+        "verified": true,
+        "artifact": "units.py",
+        "sha256": "36c1c0b43adaaa372fdb79a8b4c048de7d6ab1ea72171b06600ce8d5c9fd62d4"
+      }
+    },
+    {
+      "task": "document",
+      "state": "done",
+      "seconds": 0.0008,
+      "evidence": {
+        "verified": true,
+        "artifact": "README.md",
+        "sha256": "f18ce67bfcf210d62eac79354d2d3f9d48856b467fbf523e2b9a0cb91b227a51"
+      }
+    },
+    {
+      "task": "validate",
+      "state": "running",
+      "seconds": 0.0008,
+      "attempt": 1,
+      "role": "qa"
+    },
+    {
+      "task": "validate",
+      "state": "pending",
+      "seconds": 0.0009,
+      "reason": "Simulated temporary worker failure",
+      "retry": true
+    },
+    {
+      "task": "validate",
+      "state": "running",
+      "seconds": 0.0009,
+      "attempt": 2,
+      "role": "qa"
+    },
+    {
+      "task": "validate",
+      "state": "done",
+      "seconds": 0.0017,
+      "evidence": {
+        "verified": true,
+        "tests_passed": 3,
+        "tests_total": 3
+      }
+    }
+  ],
+  "success": true
+}

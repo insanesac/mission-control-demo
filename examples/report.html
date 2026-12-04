@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<title>Mission Control | Run evidence</title><style>
+body{background:#101827;color:#dce8f5;font:16px system-ui;max-width:1000px;margin:50px auto;padding:20px}
+h1{font-size:36px}p{color:#a8bfd6}table{width:100%;border-collapse:collapse}
+td,th{text-align:left;padding:13px;border-bottom:1px solid #34475c;overflow-wrap:anywhere}
+th{color:#65ddbe}code{color:#65ddbe}td:last-child{font-size:12px}
+</style><h1>Mission Control</h1><p>Local orchestration demo · recorded execution evidence</p>
+<h2>Run status: PASS</h2>
+<p>Implementation + documentation → QA → evidence</p>
+<table><thead><tr><th>Time (s)</th><th>Task</th><th>State</th><th>Evidence / reason</th></tr></thead><tbody><tr><td>0.0001</td><td>implement</td><td>running</td><td>{&quot;attempt&quot;: 1, &quot;role&quot;: &quot;developer&quot;}</td></tr><tr><td>0.0004</td><td>document</td><td>running</td><td>{&quot;attempt&quot;: 1, &quot;role&quot;: &quot;writer&quot;}</td></tr><tr><td>0.0007</td><td>implement</td><td>done</td><td>{&quot;evidence&quot;: {&quot;verified&quot;: true, &quot;artifact&quot;: &quot;units.py&quot;, &quot;sha256&quot;: &quot;36c1c0b43adaaa372fdb79a8b4c048de7d6ab1ea72171b06600ce8d5c9fd62d4&quot;}}</td></tr><tr><td>0.0008</td><td>document</td><td>done</td><td>{&quot;evidence&quot;: {&quot;verified&quot;: true, &quot;artifact&quot;: &quot;README.md&quot;, &quot;sha256&quot;: &quot;f18ce67bfcf210d62eac79354d2d3f9d48856b467fbf523e2b9a0cb91b227a51&quot;}}</td></tr><tr><td>0.0008</td><td>validate</td><td>running</td><td>{&quot;attempt&quot;: 1, &quot;role&quot;: &quot;qa&quot;}</td></tr><tr><td>0.0009</td><td>validate</td><td>pending</td><td>{&quot;reason&quot;: &quot;Simulated temporary worker failure&quot;, &quot;retry&quot;: true}</td></tr><tr><td>0.0009</td><td>validate</td><td>running</td><td>{&quot;attempt&quot;: 2, &quot;role&quot;: &quot;qa&quot;}</td></tr><tr><td>0.0017</td><td>validate</td><td>done</td><td>{&quot;evidence&quot;: {&quot;verified&quot;: true, &quot;tests_passed&quot;: 3, &quot;tests_total&quot;: 3}}</td></tr></tbody></table></html>
